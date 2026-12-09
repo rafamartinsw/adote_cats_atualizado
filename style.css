@@ -1,0 +1,606 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0eb;
+    color: #493b46;
+}
+
+header {
+    background-color: #fa979f;
+    padding: 5px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 100px;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 190px;
+    height: 75px;
+    object-fit: contain;
+    display: block;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #69485a;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c05d8b;
+}
+
+.apresentacao {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 60px 8%;
+}
+
+.conteudo {
+    max-width: 550px;
+}
+
+.conteudo h2 {
+    font-size: 42px;
+    color: #a34d73;
+    margin-bottom: 25px;
+}
+
+.conteudo p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    color: #66545f;
+}
+
+.botoes {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn-principal,
+.btn-secundario {
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-principal {
+    background-color: #c66b91;
+    color: white;
+}
+
+.btn-principal:hover {
+    background-color: #a34d73;
+    transform: translateY(-3px);
+}
+
+.btn-secundario {
+    border: 2px solid #c66b91;
+    color: #a34d73;
+}
+
+.btn-secundario:hover {
+    background-color: #f8dce5;
+    transform: translateY(-3px);
+}
+
+.imagem img {
+    width: 430px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(100, 50, 70, 0.15);
+}
+
+.sobre {
+    background-color: #fff7f5;
+    text-align: center;
+    padding: 60px 15%;
+}
+
+.sobre h2 {
+    color: #a34d73;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.sobre p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #66545f;
+}
+
+footer {
+    background-color: #f8dce5;
+    text-align: center;
+    padding: 22px;
+    color: #69485a;
+}
+
+.login-container {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.login-card {
+    background-color: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(100, 50, 70, 0.12);
+}
+
+.login-card h2 {
+    text-align: center;
+    color: #a34d73;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #806b77;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.login-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-card label {
+    margin-bottom: 8px;
+    color: #69485a;
+    font-weight: bold;
+}
+
+.login-card input {
+    padding: 13px;
+    border: 1px solid #e7c4d2;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    outline: none;
+    font-size: 15px;
+}
+
+.login-card input:focus {
+    border-color: #c66b91;
+    box-shadow: 0 0 5px #f3c5d7;
+}
+
+.login-card button {
+    background-color: #c66b91;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-card button:hover {
+    background-color: #a34d73;
+}
+
+.voltar {
+    text-align: center;
+    margin-top: 22px;
+}
+
+.voltar a {
+    color: #a34d73;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#botaoTema,
+#botaoMinhasVisitas {
+    background-color: #c66b91;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 24px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+#botaoTema:hover,
+#botaoMinhasVisitas:hover {
+    background-color: #a34d73;
+    transform: translateY(-2px);
+}
+
+#painelMinhasVisitas {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(100, 50, 70, 0.12);
+}
+
+#painelMinhasVisitas h2 {
+    color: #a34d73;
+}
+
+.cartao-visita {
+    background-color: #fff4f8;
+    border: 1px solid #e8c6d5;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 15px 0;
+    text-align: left;
+}
+
+.cartao-visita h3 {
+    color: #a34d73;
+}
+
+.pagina-visita {
+    max-width: 650px;
+    margin: 45px auto;
+    padding: 20px;
+}
+
+.formulario-visita {
+    background-color: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(100, 50, 70, 0.12);
+}
+
+.formulario-visita h2 {
+    text-align: center;
+    color: #a34d73;
+}
+
+.formulario-visita p {
+    text-align: center;
+    color: #66545f;
+    margin-bottom: 25px;
+}
+
+.formulario-visita label {
+    display: block;
+    margin: 18px 0 8px;
+    color: #66545f;
+    font-weight: bold;
+}
+
+.formulario-visita input,
+.formulario-visita select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddc8d2;
+    border-radius: 10px;
+    font-size: 15px;
+    background-color: white;
+    color: #55434c;
+}
+
+.botao-agendar {
+    width: 100%;
+    margin-top: 25px;
+    background-color: #c66b91;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao-agendar:hover {
+    background-color: #a34d73;
+}
+
+#mensagemVisita {
+    color: #a34d73;
+    font-weight: bold;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.contato-visita {
+    text-align: center;
+    margin: 35px 0;
+    color: #66545f;
+}
+
+.contato-visita h3,
+.contato-visita strong {
+    color: #a34d73;
+}
+
+.pagina-gatinhos {
+    max-width: 1200px;
+    margin: 45px auto;
+    padding: 20px;
+}
+
+.titulo-gatinhos {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.titulo-gatinhos h2 {
+    color: #a34d73;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.titulo-gatinhos p {
+    color: #66545f;
+    line-height: 1.6;
+}
+
+.lista-gatinhos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.card-gatinho {
+    background-color: white;
+    border-radius: 18px;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(100, 50, 70, 0.12);
+}
+
+.card-gatinho img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 13px;
+}
+
+.card-gatinho h3 {
+    color: #a34d73;
+    margin: 15px 0;
+}
+
+.card-gatinho a {
+    display: inline-block;
+    background-color: #c66b91;
+    color: white;
+    text-decoration: none;
+    padding: 11px 22px;
+    border-radius: 22px;
+    font-weight: bold;
+}
+
+.card-gatinho a:hover {
+    background-color: #a34d73;
+}
+
+/* MODO ESCURO */
+body.modo-escuro {
+    background-color: #211a22;
+    color: #f5eaf0;
+    transition: 0.3s;
+}
+
+.modo-escuro header,
+.modo-escuro footer {
+    background-color: #382536;
+}
+
+.modo-escuro .logo {
+    background-color: #fff0eb;
+    border-radius: 12px;
+    padding: 3px 8px;
+}
+
+.modo-escuro nav a {
+    color: #f5d6e4;
+}
+
+.modo-escuro nav a:hover {
+    color: #f0a2c1;
+}
+
+.modo-escuro .conteudo h2,
+.modo-escuro .sobre h2,
+.modo-escuro .titulo-gatinhos h2,
+.modo-escuro .card-gatinho h3,
+.modo-escuro #painelMinhasVisitas h2,
+.modo-escuro .formulario-visita h2,
+.modo-escuro .contato-visita h3,
+.modo-escuro .contato-visita strong {
+    color: #f0a2c1;
+}
+
+.modo-escuro .conteudo p,
+.modo-escuro .sobre p,
+.modo-escuro .titulo-gatinhos p,
+.modo-escuro .formulario-visita label,
+.modo-escuro .formulario-visita p,
+.modo-escuro .contato-visita {
+    color: #e0ced8;
+}
+
+.modo-escuro .btn-principal,
+.modo-escuro #botaoTema,
+.modo-escuro #botaoMinhasVisitas {
+    background-color: #a34d73;
+}
+
+.modo-escuro .btn-secundario {
+    color: #f0a2c1;
+    border-color: #c66b91;
+}
+
+.modo-escuro .btn-secundario:hover {
+    background-color: #493044;
+}
+
+.modo-escuro .sobre {
+    background-color: #302331;
+}
+
+.modo-escuro footer {
+    color: #f5d6e4;
+}
+
+.modo-escuro .login-card,
+.modo-escuro #painelMinhasVisitas,
+.modo-escuro .formulario-visita,
+.modo-escuro .card-gatinho {
+    background-color: #382536;
+    color: #f5eaf0;
+}
+
+.modo-escuro .login-card h2 {
+    color: #f0a2c1;
+}
+
+.modo-escuro .subtitulo {
+    color: #e0ced8;
+}
+
+.modo-escuro .login-card label {
+    color: #f5d6e4;
+}
+
+.modo-escuro .login-card input,
+.modo-escuro .formulario-visita input,
+.modo-escuro .formulario-visita select {
+    background-color: #241c27;
+    color: white;
+    border-color: #80516d;
+}
+
+.modo-escuro .login-card input::placeholder {
+    color: #bda9b7;
+}
+
+.modo-escuro .login-card input:focus {
+    border-color: #e28caf;
+}
+
+.modo-escuro .voltar a {
+    color: #f0a2c1;
+}
+
+.modo-escuro #botaoTema:hover,
+.modo-escuro #botaoMinhasVisitas:hover {
+    background-color: #925675;
+}
+
+.modo-escuro .cartao-visita {
+    background-color: #493449;
+    border-color: #76536b;
+    color: white;
+}
+
+.modo-escuro .cartao-visita h3 {
+    color: #f0a2c1;
+}
+
+.modo-escuro .card-gatinho a {
+    background-color: #a34d73;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px 5%;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .apresentacao {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .conteudo h2 {
+        font-size: 32px;
+    }
+
+    .botoes {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .imagem img {
+        width: 100%;
+        height: auto;
+    }
+
+    .sobre {
+        padding: 40px 8%;
+    }
+
+    .login-card {
+        padding: 25px;
+    }
+
+    .lista-gatinhos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .pagina-visita {
+        margin: 20px auto;
+    }
+
+    .formulario-visita {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 520px) {
+    .lista-gatinhos {
+        grid-template-columns: 1fr;
+    }
+}

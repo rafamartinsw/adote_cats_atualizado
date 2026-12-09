@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendar visita - Adote um Gatinho</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="entrada.html" class="logo">
+            <img src="logo-adote-cats.png" alt="Logo Adote Cats">
+        </a>
+        <nav>
+            <a href="entrada.html">Início</a>
+            <a href="entrada.html#sobre">Sobre o projeto</a>
+            <a href="gatinhos.html">Gatinhos</a>
+        </nav>
+    </header>
+
+    <main class="pagina-visita">
+        <section class="formulario-visita">
+            <h2>Agende sua visita </h2>
+            <p>Escolha o melhor dia e horário para conhecer nossos gatinhos!</p>
+            <form id="formVisita">
+                <label for="dataVisita">Data da visita</label>
+                <input type="date" id="dataVisita" required>
+
+                <label for="horarioVisita">Horário da visita</label>
+                <select id="horarioVisita" required>
+                    <option value="">Selecione um horário</option>
+                </select>
+
+                <button type="submit" class="botao-agendar">Agendar visita</button>
+            </form>
+            <p id="mensagemVisita"></p>
+        </section>
+
+        <section class="contato-visita">
+            <h3>Precisa falar com a gente?</h3>
+            <p>Entre em contato pelo telefone:</p>
+            <strong>(14) 0000-0000</strong>
+        </section>
+    </main>
+
+    <footer>
+        <p>🐾 Adote um Gatinho | Um lar, uma nova história.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

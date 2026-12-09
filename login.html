@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Adote um Gatinho</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="entrada.html" class="logo">
+            <img src="logo-adote-cats.png" alt="Logo Adote Cats">
+        </a>
+        <nav>
+            <a href="entrada.html">Início</a>
+            <a href="entrada.html#sobre">Sobre o projeto</a>
+        </nav>
+    </header>
+
+    <main class="login-container">
+        <div class="login-card">
+            <h2>Bem-vindo(a)!</h2>
+            <p class="subtitulo">
+                Preencha seus dados para continuar
+                e conhecer nossos gatinhos.
+            </p>
+            <form id="formLogin">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" placeholder="Digite seu nome" required>
+
+                <label for="endereco">Endereço</label>
+                <input type="text" id="endereco" placeholder="Digite seu endereço" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" placeholder="Digite seu e-mail" required>
+
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" placeholder="Digite sua senha" required>
+
+                <button type="submit">Entrar</button>
+            </form>
+            <p class="voltar">
+                <a href="entrada.html">← Voltar para o início</a>
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>🐾 Adote um Gatinho | Um lar, uma nova história.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
