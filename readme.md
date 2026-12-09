@@ -1,7 +1,7 @@
 # Adote Cats
 
 ## Sobre o projeto
-O **Adote Cats** é um site criado para divulgar gatinhos que estão procurando um lar. Nele, é possível conhecer os gatos disponíveis, realizar um cadastro e agendar uma visita. Projeto feito em dupla por: Rafaela Martins e Tayna Santos
+O **Adote Cats** é um site criado para divulgar gatinhos que estão procurando um lar. Nele, é possível conhecer os gatos disponíveis, realizar um cadastro e agendar uma visita. O Projeto foi feito para uma avaliaçaõ final de bimestre do curso. Realizado em dupla por: Rafaela Martins e Tayna Santos
 
 ## Requisitos
 Para abrir e rodar o projeto, é necessário ter:
